@@ -49,8 +49,8 @@ Strong-WiFi/
 1.  نزّل المشروع أو استنسخ المستودع:
 
     ``` bash
-    git clone <رابط-المستودع>
-    cd <اسم-المجلد>
+    git clone https://github.com/MohammedHamzaPr/Strong-WiFi.git
+    cd Strong-WiFi
     ```
 
 2.  امنح سكربت الإعداد صلاحية التنفيذ:
